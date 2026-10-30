@@ -56,7 +56,7 @@ extra_script: |
             <div class="pub-label"><span class="label-id label-conf">[C5]</span></div>
             <div class="pub-content">
                 <span class="pub-venue">EMSOFT'26</span>
-                <span class="my-name">T. Ahmed</span> and <span class="advisor-name">M. Hasan†</span>,
+                M. Babar, <span class="my-name">T. Ahmed</span>, and <span class="advisor-name">M. Hasan†</span>,
                 "Understanding the Pitfalls of a Differentially Private Fixed-Priority Real-Time Scheduler,"
                 <span class="pub-proc">in Proc. of ACM International Conference on Embedded Software (EMSOFT)</span>, 2026.
                 <a href="https://monowarhasan.info/papers/RT-DPS_Pitfalls_EMSOFT26.pdf" class="pdf-link" target="_blank" rel="noopener">[PDF]</a>
