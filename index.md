@@ -16,6 +16,8 @@ extra_script: |
     <div class="section-ribbon"></div>
     <table class="news-table" id="newsTable">
         <tbody>
+            <tr><td class="news-date">Dec 12, 2026</td><td> I recieved the prestigious AWS Graduate Student Scholarship by EECS, WSU for 2026-27.</td></tr>
+            <tr><td class="news-date">May 05, 2026</td><td>My paper on <a href="https://drive.google.com/file/d/1Y0HJy_UNBb5PfSzTVoYzsZRDexrj8uur/view?usp=sharing" target="_blank">Real-Time networking using RL</a> got accepted at <a href="https://www.sigapp.org/sac/sac2027/" target="_blank">SAC 2027</a>.</td></tr>
             <tr><td class="news-date">May 05, 2026</td><td>I recieved the IEEE TCRTS Student Travel Grant and WSU GPSA Travel Grant.</td></tr>
             <tr><td class="news-date">Apr 25, 2026</td><td>I will be starting as a Data Science Intern at <a href="https://www.pnnl.gov/" target="_blank">PNNL</a> for Summer-2026.</td></tr>
             <tr><td class="news-date">Mar 28, 2026</td><td>I recieved the <a href="https://cps-iot-week2026.inria.fr/student-travel-award.php#main" target="_blank">ACM SIGBED'26 Student Travel Award</a>.</td></tr>
