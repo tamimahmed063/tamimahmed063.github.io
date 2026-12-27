@@ -4,6 +4,7 @@ title: tamim063
 extra_script: |
   <script>
       const LINKS = {
+          C6_pdf:      "https://drive.google.com/file/d/1Y0HJy_UNBb5PfSzTVoYzsZRDexrj8uur/view?usp=sharing"
           C4_pdf:      "https://drive.google.com/file/d/15jUwxP4oofPl-x4DsPBstPLn-CBTukHh/view?usp=sharing",
           C3_pdf:      "https://drive.google.com/file/d/1qb5J9FzmqfO04XZfJ6VZyYMjYqc31fyt/view",
           W1_poster:   "https://drive.google.com/file/d/1wieu6UwceExOBWPBwGy0q_0ZAd6I8pIE/view",
@@ -51,6 +52,17 @@ extra_script: |
     <div class="pub-legend-divider"></div>
 
     <ul class="pub-list">
+
+        <li class="pub-item">
+            <div class="pub-label"><span class="label-id label-conf">[C6]</span></div>
+            <div class="pub-content">
+                <span class="pub-venue">RTAS'26</span>
+                <span class="my-name">T. Ahmed</span> <span class="advisor-name">M. Hasan†</span>,
+                "Event-triggered flow routing in real-time networks,"
+                <span class="pub-proc">in Proc. of ACM/SIGAPP Symposium on Applied Computing (SAC), accepted for publication, 2027</span>.
+                <a data-link="C6_pdf" class="pdf-link" target="_blank" rel="noopener">[PDF]</a>
+            </div>
+        </li>
 
         <li class="pub-item">
             <div class="pub-label"><span class="label-id label-conf">[C5]</span></div>
